@@ -1,0 +1,28 @@
+:root {
+  --primary-text-color: #ffffff;
+  --secondary-text-color: #5d5e7e;
+  --app-bg-color: #181824;
+  --ui-bg-color: #25273c;
+  --selected-color: #9743f6;
+  --font-size-base: 18px;
+
+  --checkbox-gradient: linear-gradient(
+    90deg,
+    rgba(107, 213, 255, 1) 0%,
+    rgba(168, 117, 255, 1) 100%
+  );
+}
+
+[data-theme="light"] {
+  --primary-text-color: #1b1b1d;
+  --secondary-text-color: #a2a2a8;
+  --app-bg-color: #ffffff;
+  --ui-bg-color: #e6e6ee;
+  --selected-color: #3cc207;
+
+  --checkbox-gradient: linear-gradient(
+    90deg,
+    rgb(142, 255, 107) 0%,
+    rgb(117, 255, 221) 100%
+  );
+}

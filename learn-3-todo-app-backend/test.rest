@@ -1,0 +1,21 @@
+### 
+
+get http://localhost:3000/api/todo
+
+###
+
+post http://localhost:3000/api/todo
+Content-Type: application/json
+
+{
+  "text": "Learn React"
+}
+
+
+###
+delete http://localhost:3000/api/todo
+Content-Type: application/json
+
+{
+  "ids": ["1", "2"]
+}

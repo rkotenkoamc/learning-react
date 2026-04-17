@@ -1,0 +1,21 @@
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .buttons {
+    display: flex;
+    gap: 10px;
+  }
+
+  h1.app-name {
+    color: var(--primary-text-color);
+    letter-spacing: 10px;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--selected-color);
+    }
+  }
+}

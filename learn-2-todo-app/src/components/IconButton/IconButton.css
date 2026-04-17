@@ -1,0 +1,19 @@
+.icon-button {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+
+  background-color: var(--ui-bg-color);
+  color: var(--primary-text-color);
+
+  box-sizing: border-box;
+  border-radius: 5px;
+  font-size: 25px;
+  cursor: pointer;
+
+  &:hover {
+    color: var(--selected-color);
+  }
+}

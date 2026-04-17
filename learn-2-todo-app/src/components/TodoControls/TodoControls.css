@@ -1,0 +1,138 @@
+.todo-controls {
+  
+  .todos-list-container {
+    background-color: var(--ui-bg-color);
+    border-radius: 10px;
+  }
+
+  .todos-list-info {
+    display: flex;
+    justify-content: space-between;
+
+    background-color: var(--ui-bg-color);
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: var(--secondary-text-color);
+  }
+
+  .todo-list-filters {
+    display: flex;
+    justify-content: space-evenly;
+
+    margin-top: 15px;
+
+    background-color: var(--ui-bg-color);
+    padding: 15px 20px;
+    border-radius: 10px;
+
+    color: var(--secondary-text-color);
+  }
+
+  .add-todo-input {
+    margin-bottom: 15px;
+    background-color: var(--ui-bg-color);
+    border-radius: 10px;
+  }
+
+  .todos-list {
+    .todo-item {
+      border-bottom: 1px solid var(--secondary-text-color);
+      .todo-item-text-done {
+        text-decoration: line-through;
+        color: var(--secondary-text-color);
+      }
+    }
+  }
+
+  .todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    color: var(--primary-text-color);
+    font-size: var(--font-size-base);
+
+    .todo-info {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+    }
+
+    .delete-todo {
+      height: 20px;
+      font-size: var(--font-size-base);
+      display: flex;
+      align-items: center;
+      color: var(--secondary-text-color);
+      cursor: pointer;
+
+      &:hover {
+        color: var(--primary-text-color);
+      }
+    }
+
+    .done {
+      text-decoration: line-through;
+      color: var(--secondary-text-color);
+    }
+
+    input[type="text"] {
+      flex: 1;
+      background: none;
+      border: none;
+      color: var(--primary-text-color);
+      font-size: var(--font-size-base);
+      outline: none;
+      box-sizing: border-box;
+
+      &::placeholder {
+        color: var(--secondary-text-color);
+      }
+    }
+
+    input[type="checkbox"] {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border: 1px solid var(--secondary-text-color);
+      border-radius: 20px;
+      background: none;
+      cursor: pointer;
+      margin-right: 15px;
+    }
+
+    input[type="checkbox"]:checked {
+      position: relative;
+
+      border: none;
+      background: var(--checkbox-gradient);
+
+      &::after {
+        content: "";
+        position: absolute;
+
+        width: 4px;
+        height: 8px;
+        border: solid var(--primary-text-color);
+        border-width: 0 3px 3px 0;
+
+        transform: translate(100%, 35%) rotate(45deg);
+      }
+    }
+  }
+
+  button {
+    background: none;
+    border: none;
+    font-weight: bold;
+    color: var(--secondary-text-color);
+    cursor: pointer;
+
+    &.active {
+      color: var(--selected-color);
+    }
+    &:hover {
+      color: var(--primary-text-color);
+    }
+  }
+}
